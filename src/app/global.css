@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url(../css/variables/Color.css);
+@import url(../css/features/header.css);
+
+@import url(../css/components/titre.css);
+
+@import url(../css/components/artistes.css);
+@import url(../css/features/footer.css);
+@import url(../css/Base.css);
+
+@media (max-width: 1024px) {
+  .splide__arrow {
+    display: none !important;
+  }
+}
